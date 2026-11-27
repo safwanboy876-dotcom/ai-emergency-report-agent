@@ -1,0 +1,6 @@
+{
+  "name": "AI Emergency Report Agent",
+  "description": "Report. Respond. Protect. Intelligent AI emergency reporting, triage assistant, verified resource locator, and incident tracking platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
